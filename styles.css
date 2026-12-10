@@ -319,7 +319,7 @@ body.is-leaving #main { animation: page-out .16s ease both; }
   :root { --gutter: clamp(18px, 5.5vw, 40px); --nav-top: 13px; }
   .hero { min-height: max(595px, 86vh); min-height: max(595px, 86svh); }
   .hero-inner { align-items: flex-start; padding-block: clamp(129px, 25svh, 213px) 174px; }
-  .hero h1 { font-size: clamp(3rem, 11vw, 5.5rem); }
+  .hero h1 { font-size: 4rem; overflow-wrap: anywhere; }
   .hero-copy { margin-top: 15px; }
   .hero-plane::before { clip-path: polygon(80% 0, 100% 0, 100% 24%, 36% 61%, 24% 61%); }
   .hero-plane::after { clip-path: polygon(0 76%, 54% 76%, 29% 100%, 0 100%); }
@@ -339,6 +339,7 @@ body.is-leaving #main { animation: page-out .16s ease both; }
   .site-nav a { min-height: 40px; }
   .nav-pass { min-height: 35px; }
   .nav-pass span { display: none; }
+  .hero h1 { font-size: 3rem; }
   .hero-break { display: none; }
   .hero-copy { max-width: 31ch; }
   .hero .actions { margin-top: 22px; gap: 9px; }
@@ -353,7 +354,7 @@ body.is-leaving #main { animation: page-out .16s ease both; }
   .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 370px) {
-  .hero h1 { font-size: 2.92rem; }
+  .hero h1 { font-size: 2.45rem; }
 }
 
 
