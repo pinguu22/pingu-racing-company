@@ -183,3 +183,41 @@ summary+p {padding:var(--s2) 0 var(--s4)}
  .hero .button{font-size:.835rem}
  .site-nav {font-size:.84rem}
 }
+
+.contact fieldset {
+  min-width:0;margin:var(--s6) 0;padding:0;border:0;
+}
+.contact .fields {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5);
+}
+.contact .wide {grid-column:1/-1}
+.contact label {display:block;margin-bottom:var(--s2);font-weight:500}
+.contact .optional {font-weight:400;color:var(--muted)}
+.contact :is(input,select,textarea,button) {
+  display:block;font:inherit;width:100%;min-height:var(--control);
+  padding:.7rem 1rem;background:#1a1a1a;color:var(--white);
+  border:1px solid #505052;border-radius:0;opacity:1;
+  -webkit-text-fill-color:currentColor;
+}
+.contact ::placeholder {color:#aaa;-webkit-text-fill-color:currentColor;opacity:1}
+.contact .topic-select {position:relative}
+.contact select {appearance:none;-webkit-appearance:none;padding-right:3rem;cursor:pointer}
+.contact select:invalid {color:#aaa}
+.contact option {color:var(--white);background:#1a1a1a}
+.contact .topic-select::after {
+  content:"";position:absolute;right:1.2rem;top:50%;pointer-events:none;
+  width:.5rem;height:.5rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;
+  transform:translateY(-72%) rotate(45deg);
+}
+.contact :is(input,textarea,select):focus {border-color:var(--red)}
+.contact button:disabled {cursor:not-allowed}
+.contact textarea {resize:none;min-height:8rem}
+.contact button {
+  display:inline-flex;align-items:center;justify-content:center;gap:var(--s4);
+  width:auto;margin-top:var(--s6);background:#281c1c;border-color:#985250;color:#efc5c3;
+}
+.contact .contact-note {font-size:.92rem;border-top:1px solid var(--line);padding-top:var(--s5)}
+@media(max-width:670px) {
+  .contact .fields {grid-template-columns:minmax(0,1fr);gap:var(--s4)}
+  .contact button {width:100%}
+}

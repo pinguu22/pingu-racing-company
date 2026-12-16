@@ -18,7 +18,30 @@
  <div class="site-nav"><a href="index.html" >Start</a><a href="events.html" >Events</a><a href="ueber-uns.html" >Über uns</a><a href="kontakt.html" aria-current="page">Kontakt</a></div>
  <a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></nav></header>
 <main id="inhalt" tabindex="-1" class="page">
-<header class="page-head"><div class="stripe"></div><div class="eyebrow">Kontakt</div><h1>Im Austausch.</h1><p>Fragen, Ideen oder etwas, das du mit uns teilen möchtest? Wir freuen uns, von dir zu hören.</p></header><section class="band" ><div class="eyebrow">Kontaktwege</div><div><h2>Kontaktmöglichkeiten.</h2><div class="line"><strong>General Enquiries</strong><span>Allgemeine Anfragen und Informationen</span></div><div class="line"><strong>Event Enquiries</strong><span>Veranstaltungen und Teilnahme</span></div><div class="line"><strong>Partnerships</strong><span>Ideen und zukünftige Kooperationen</span></div><p>Die Projektadresse folgt. WhatsApp bleibt eingeladenen Personen vorbehalten.</p></div></section>
+<header class="page-head"><div class="stripe"></div><div class="eyebrow">Kontakt</div><h1>Im Austausch.</h1><p>Fragen, Ideen oder etwas, das du mit uns teilen möchtest? Wir freuen uns, von dir zu hören.</p></header>
+<section class="band contact" aria-labelledby="form-title">
+  <div class="eyebrow">Kontaktformular</div>
+  <div>
+    <h2 id="form-title">Schreib uns.</h2>
+    <p id="availability">Du kannst das Formular bereits ausfüllen. Der Versand ist noch nicht freigeschaltet.</p>
+    <form spellcheck="false" aria-labelledby="form-title" aria-describedby="availability" autocomplete="off">
+      <fieldset>
+        <div class="fields">
+          <div class="wide"><label for="topic">Thema</label><div class="topic-select"><select id="topic" required><option value="" selected disabled>Thema wählen</option><option>Allgemeine Anfrage</option><option>Events und Teilnahme</option><option>Kooperationen</option></select></div></div>
+          <div><label for="contact-name">Name <span class="optional">(optional)</span></label><input id="contact-name" maxlength="100" placeholder="Dein Name"></div>
+          <div><label for="email">E-Mail</label><input id="email" type="email" required maxlength="254" placeholder="Deine E-Mail-Adresse"></div>
+          <div class="wide"><label for="message">Nachricht</label><textarea id="message" required maxlength="2000" placeholder="Worum geht’s?"></textarea></div>
+          </div>
+        <button type="button" disabled>Nachricht senden
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="7" width="10" height="8" rx="1"/><path d="M5 7V4a3 3 0 0 1 6 0v3"/>
+          </svg>
+        </button>
+      </fieldset>
+    </form>
+    <p class="contact-note">Die Projektadresse folgt. WhatsApp bleibt eingeladenen Personen vorbehalten.</p>
+  </div>
+</section>
 </main>
 <footer class="wrap"><a class="brand" href="index.html"><img src="mark.svg" width="32" alt="">PINGU RACING COMPANY</a><div class="tools"><a href="hinweise.html">Datenschutz &amp; Teilnahme</a></div></footer>
 </body>
