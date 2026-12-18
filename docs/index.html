@@ -6,17 +6,19 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Pingu Racing Company ist eine unabhängige Initiative für gemeinsame Ausfahrten in Norddeutschland.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://kyujzqmborsjdrtjoruq.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Gemeinsam unterwegs. · Pingu Racing Company</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="access.css">
+<script src="access.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="site-header"><nav class="nav-shell" aria-label="Hauptnavigation">
  <a class="nav-brand" href="index.html" aria-label="Pingu Racing Company · Start"><img alt="" src="mark.svg"></a>
  <div class="site-nav"><a href="index.html" aria-current="page">Start</a><a href="events.html" >Events</a><a href="ueber-uns.html" >Über uns</a><a href="kontakt.html" >Kontakt</a></div>
- <a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></nav></header>
+ <div class="access-nav"><a id="access" href="zugang.html">Zugang</a><a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></div></nav></header>
 <main id="inhalt" tabindex="-1">
 <section class="hero">
       <div class="geometry" aria-hidden="true">

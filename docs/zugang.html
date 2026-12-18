@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Persönlicher Zugang für eingeladene Mitglieder.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://kyujzqmborsjdrtjoruq.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Zugang · Pingu Racing Company</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="access.css">
+<script src="access.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="site-header"><nav class="nav-shell" aria-label="Hauptnavigation">
+ <a class="nav-brand" href="index.html" aria-label="Pingu Racing Company · Start"><img alt="" src="mark.svg"></a>
+ <div class="site-nav"><a href="index.html" >Start</a><a href="events.html" >Events</a><a href="ueber-uns.html" >Über uns</a><a href="kontakt.html" >Kontakt</a></div>
+ <div class="access-nav"><a id="access" href="zugang.html">Zugang</a><a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></div></nav></header>
+<main id="inhalt" tabindex="-1" class="page">
+<header class="page-head"><div class="stripe"></div><div class="eyebrow">Pingu Racing Company</div><h1 id="heading">Zugang.</h1><p id="intro">Für eingeladene Mitglieder und die Projektleitung.</p></header>
+<p id="info" role="status"></p>
+<section class="band contact" id="login"><div class="eyebrow">Anmelden</div>
+<form id="signin"><div class="fields">
+<div><label for="account">E-Mail</label><input id="account" type="email" autocomplete="username" required maxlength="254"></div>
+<div><label for="password">Passwort</label><input id="password" type="password" autocomplete="current-password" required maxlength="256"></div></div>
+<button disabled>Anmelden →</button></form>
+<form id="verify" hidden><p id="setup"></p><label for="otp">Code aus deiner Authenticator-App</label><input id="otp" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code"><button>Bestätigen →</button></form>
+</section>
+<section id="desk" hidden aria-label="Race Office"></section>
+</main>
+<footer class="wrap"><a class="brand" href="index.html"><img src="mark.svg" width="32" alt="">PINGU RACING COMPANY</a><div class="tools"><a href="hinweise.html">Datenschutz &amp; Teilnahme</a></div></footer>
+</body>
+</html>

@@ -6,19 +6,21 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Hinweise zur privaten Ausfahrt und zur Website von Pingu Racing Company.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://kyujzqmborsjdrtjoruq.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Datenschutz und Teilnahme · Pingu Racing Company</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="access.css">
+<script src="access.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="site-header"><nav class="nav-shell" aria-label="Hauptnavigation">
  <a class="nav-brand" href="index.html" aria-label="Pingu Racing Company · Start"><img alt="" src="mark.svg"></a>
  <div class="site-nav"><a href="index.html" >Start</a><a href="events.html" >Events</a><a href="ueber-uns.html" >Über uns</a><a href="kontakt.html" >Kontakt</a></div>
- <a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></nav></header>
+ <div class="access-nav"><a id="access" href="zugang.html">Zugang</a><a class="nav-pass frame" href="first-drive.html#teilnahme">Teilnahmeinfos ↗</a></div></nav></header>
 <main id="inhalt" tabindex="-1" class="page">
-<header class="page-head"><div class="stripe"></div><div class="eyebrow">Hinweise</div><h1>Datenschutz & Teilnahme.</h1><p>Die erste Ausfahrt befindet sich in Planung. Eine Registrierung ist noch nicht möglich.</p></header><section class="band" ><div class="eyebrow">01 / Website</div><div><h2>Datenschutz.</h2><p>Der Versand über das Kontaktformular ist deaktiviert. Die Website speichert oder übermittelt deine Eingaben nicht. Die Website verwendet keine eigenen Cookies oder Analysewerkzeuge. Informationen zur Bereitstellung der Website und zum Datenschutz folgen.</p></div></section>
+<header class="page-head"><div class="stripe"></div><div class="eyebrow">Hinweise</div><h1>Datenschutz & Teilnahme.</h1><p>Die erste Ausfahrt befindet sich in Planung. Eine Registrierung ist noch nicht möglich.</p></header><section class="band" ><div class="eyebrow">01 / Website</div><div><h2>Datenschutz.</h2><p><span id="policy">Der Versand über das Kontaktformular ist deaktiviert. Die Website speichert oder übermittelt deine Eingaben nicht.</span> Für den geschützten Zugang verwenden wir Supabase in Frankfurt. Während der Anmeldung speichert der Browser ein zeitlich begrenztes Sitzungstoken im aktuellen Tab. Die Website verwendet keine eigenen Cookies oder Analysewerkzeuge. Informationen zur Bereitstellung der Website und zum Datenschutz folgen.</p></div></section>
 <section class="band" ><div class="eyebrow">02 / Einladung</div><div><h2>Teilnahme.</h2><p>Die Ausfahrt ist für einen eingeladenen Kreis vorgesehen. Weitere Informationen zu den Teilnahmebedingungen folgen vor der Registrierung.</p></div></section>
 <section class="band" ><div class="eyebrow">03 / Fotos & Videos</div><div><h2>Medien.</h2><p>Die Entscheidung über die Freigabe von Aufnahmen ist freiwillig. Näheres zu Aufnahmen und ihrer Verwendung folgt vor der Veranstaltung.</p></div></section>
 </main>
